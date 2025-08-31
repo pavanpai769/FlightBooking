@@ -1,0 +1,3 @@
+node 20.19.3
+npm 10.8.2
+after cloning run "npm run dev"
